@@ -1,8 +1,4 @@
-- 👋 Hi, I’m @imagh (Akash Ghosh)
-- 👀 I’m interested in Software Development.
-- 🌱 I’m currently practicing a lot of Algorithms and DS problems.
-- 💞️ I’m looking to collaborate on developing backends.
-- 📫 You can reach me on akashg.sde@gmail.com
+Software engineer & team lead in Bangalore. Built claude-project-starter-kit: a plan-first, test-first process for Claude Code.
 
 [How to install MongoDB 4.4 on Ubuntu 22.04 LTS](./install-mongo4.4-on-ubuntu-22.md)
 
