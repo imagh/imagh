@@ -1,6 +1,19 @@
-Software engineer & team lead in Bangalore. Built claude-project-starter-kit: a plan-first, test-first process for Claude Code.
+# Hi, I'm Akash 👋
 
-[How to install MongoDB 4.4 on Ubuntu 22.04 LTS](./install-mongo4.4-on-ubuntu-22.md)
+Software engineer based in Bangalore, working as a developer, team lead and repository owner.
+I build and maintain backend services, mostly in private repositories.
+
+## Featured project
+
+### [claude-project-starter-kit](https://github.com/imagh/claude-project-starter-kit)
+An engineering process that Claude Code follows in any repo, new or existing.
+
+- 🧭 Plans first, writes tests first and reviews its own work
+- 🤖 Three role agents: architect, senior full-stack dev and code reviewer
+- 📦 Small PRs, up-to-date docs and built-in security rules
+- ⚙️ One-line install, then `/setup-kit`
+
+`Claude Code` · `Python 3.9+` · `git` · MIT licensed
 
 <!---
 imagh/imagh is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
